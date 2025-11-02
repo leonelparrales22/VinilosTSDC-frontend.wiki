@@ -1,0 +1,1 @@
+Wiki del proyecto se encuentra en el repositorio [VinilosTSDC-backend](https://github.com/leonelparrales22/VinilosTSDC-backend/wiki)

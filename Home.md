@@ -1,1 +1,49 @@
-Welcome to the VinilosTSDC-frontend wiki!
+# MISW4203 Proyecto del Curso - VinilosTSDC
+
+Curso: Ingeniería de Software para Aplicaciones Móviles
+
+Periodo: 2025-15
+
+Integrantes
+
+| Nombre                              | Email Uniandes               | Usuario GitHub    |
+| ----------------------------------- | ---------------------------- | ----------------- |
+| Leonel Alexander Parrales Machuca   | l.parrales@uniandes.edu.co   | leonelparrales22  |
+| Maycol Steven Avendaño Niño         | m.avendanon@uniandes.edu.co  | maycolan          |
+| Cristhian Sneider Contreras Barrera | c.contrerasb@uniandes.edu.co | criscont17        |
+| Danny Zamorano Vallejo              | d.zmorano@uniandes.edu.co    | dzamoranouniandes |
+
+## Contrato Equipo
+
+[Reglas y Compromisos Ing de Software Móviles.pdf](https://github.com/user-attachments/files/22875263/Contrato-Equipo.pdf)
+
+## Bitácora Reuniones Grupales
+
+### Semana 1
+
+- [Acta de Reunión - Semana 1.pdf](https://github.com/user-attachments/files/22875173/Acta.de.Reunion.-.Semana.1.pdf)
+
+### Semana 2
+
+- [Acta de Reunión - Semana 2.pdf](https://github.com/user-attachments/files/22993555/Acta.de.Reunion.-.Semana.2.pdf)
+- [Inception](Inception)
+- [Mockups Navegación - App Vinilos TSDC](https://marvelapp.com/prototype/34jd985g/screen/97985921)
+
+### Semana 3
+
+- [Acta de Reunión - Semana 3.pdf](https://github.com/user-attachments/files/23153659/Acta.de.Reunion.-.Semana.3.pdf)
+- [Retrospectiva Inception](RetrospectivaInception)
+- [Diseño Arquitectura](DisenoArquitectura)
+
+### Semana 4
+
+- [Acta de Reunión - Semana 4.pdf]()
+- [Diseño Arquitectura](DisenoArquitectura)
+
+## Sprint Backlog
+
+[GitHub Project Backlog HUs y Tareas](https://github.com/users/leonelparrales22/projects/2)
+
+- [Sprint 1](Sprint-1)
+- [Sprint 2](Sprint-2)
+- [Sprint 3](Sprint-3)
